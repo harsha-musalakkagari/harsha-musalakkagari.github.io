@@ -257,3 +257,15 @@ a:focus-visible, button:focus-visible {
   .screenshot-card img, .screenshot-feature img { height: auto; max-height: 250px; min-height: 145px; object-fit: contain; }
   .project-actions { gap: 8px 18px; }
 }
+
+/* Profile Picture */
+.profile-photo {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #14b8a6;
+    margin-bottom: 24px;
+    display: block;
+}
